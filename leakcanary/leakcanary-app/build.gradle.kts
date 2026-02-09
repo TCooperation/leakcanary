@@ -62,7 +62,7 @@ android {
   }
 
   composeOptions {
-    kotlinCompilerExtensionVersion = "1.4.7"
+    kotlinCompilerExtensionVersion = "1.5.10"
   }
 
   packagingOptions {
@@ -94,9 +94,9 @@ dependencies {
   debugImplementation("androidx.compose.ui:ui-test-manifest:${libs.versions.compose.get()}")
   // TODO Split out what's included in debug vs the subset for release
   implementation(projects.leakcanary.leakcanaryAndroid)
-  implementation("com.google.dagger:hilt-android:2.43.2")
+  implementation("com.google.dagger:hilt-android:2.48")
   implementation(libs.okio2)
-  kapt("com.google.dagger:hilt-compiler:2.43.2")
+  kapt("com.google.dagger:hilt-compiler:2.48")
 }
 
 kapt {

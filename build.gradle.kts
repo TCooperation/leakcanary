@@ -12,6 +12,9 @@ buildscript {
     google()
     gradlePluginPortal()
     mavenCentral()
+//
+//    maven { url 'https://maven.aliyun.com/repository/jcenter' }
+//    maven { url 'https://maven.aliyun.com/repository/google' }
   }
   dependencies {
     classpath(libs.gradlePlugin.android)
@@ -22,7 +25,7 @@ buildscript {
     classpath(libs.gradlePlugin.binaryCompatibility)
     classpath(libs.gradlePlugin.keeper)
     classpath(libs.gradlePlugin.sqldelight)
-    classpath("com.google.dagger:hilt-android-gradle-plugin:2.43.2")
+    classpath("com.google.dagger:hilt-android-gradle-plugin:2.48")
   }
 }
 
@@ -44,7 +47,9 @@ apply(plugin = "org.jetbrains.dokka")
 
 repositories {
   // Needed for the Dokka plugin.
+  google()
   gradlePluginPortal()
+  mavenCentral()
 }
 
 // Config shared for all subprojects
@@ -52,6 +57,7 @@ subprojects {
 
   repositories {
     google()
+    gradlePluginPortal()
     mavenCentral()
     //    maven {
     //      url 'https://oss.sonatype.org/content/repositories/snapshots/'
