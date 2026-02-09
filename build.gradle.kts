@@ -153,7 +153,9 @@ configure(subprojects.filter {
   pluginManager.withPlugin("com.vanniktech.maven.publish") {
     extensions.configure<MavenPublishBaseExtension> {
       publishToMavenCentral(SonatypeHost.S01)
-      signAllPublications()
+      if (project.hasProperty("signing.enabled")) {
+        signAllPublications()
+      }
     }
   }
 }
